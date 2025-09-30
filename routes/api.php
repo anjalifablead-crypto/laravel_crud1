@@ -3,6 +3,7 @@
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\ApiCrudController;
+use App\Http\Controllers\CustomerController;
 
 /*
 |--------------------------------------------------------------------------
@@ -24,3 +25,4 @@ Route::get('/apidata', [ApiCrudController::class, 'view']);
 Route::post('/apidata', [ApiCrudController::class, 'store']);
 Route::delete('/apidata/{id}', [ApiCrudController::class, 'destroy']);
 Route::put('/apidata/{id}', [ApiCrudController::class, 'update']);
+Route::post('/registration', [CustomerController::class, 'store']);

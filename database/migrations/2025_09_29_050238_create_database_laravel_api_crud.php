@@ -16,6 +16,9 @@ return new class extends Migration
             $table->string('sname');
             $table->string('contact');
             $table->string('mail');
+            $table->string('gender')->nullable();
+            $table->string('hobby')->nullable();
+            $table->string('city')->nullable();
             $table->string('pass');
             $table->timestamps();
         });

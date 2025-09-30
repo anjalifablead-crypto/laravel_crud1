@@ -1,7 +1,9 @@
 <?php
 
+
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\ViewController;
+use App\Http\Controllers\RegController;
 /*
 |--------------------------------------------------------------------------
 | Web Routes
@@ -12,4 +14,6 @@ use App\Http\Controllers\ViewController;
 | be assigned to the "web" middleware group. Make something great!
 |
 */
+
 Route::get('/apidata', [ViewController::class, 'index']);
+Route::get('/registration', [RegController::class, 'index']);
