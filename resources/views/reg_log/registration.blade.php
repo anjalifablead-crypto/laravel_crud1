@@ -239,6 +239,8 @@
                         icon:'success',
                         timer:1500,
                         showConfirmButton:false
+
+                        
                     });
                     $("#customerForm")[0].reset();
                 },
