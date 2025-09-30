@@ -14,6 +14,9 @@ class Laravel_Api_Crud extends Model
         'sname',
         'contact',
         'mail',
+        'gender',
+        'hobby',
+        'city',
         'pass'
     ];
 }
